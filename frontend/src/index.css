@@ -1,0 +1,69 @@
+/* Root aur layout hamesha full width */
+#root,
+.ant-layout {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Row kabhi shrink na ho */
+.ant-row {
+  width: 100%;
+}
+
+/* Card flex column banao — actions hamesha bottom pe rahe */
+.product-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Body flex grow kare taaki actions neeche dhakelo */
+.product-card .ant-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+}
+
+/* Meta info bhi flex — price/category bottom tak aaye */
+.product-card .ant-card-meta {
+  flex: 1;
+}
+
+/* Actions area clean + bottom aligned */
+.product-card .ant-card-actions {
+  padding: 0 12px 12px;
+  border-top: none;
+  margin-top: auto;
+}
+
+.product-card .ant-card-actions > li {
+  padding: 0;
+  margin: 0;
+}
+
+/* Button full width, proper height */
+.product-card .ant-card-actions button {
+  width: 100%;
+  height: 44px;
+  font-weight: 600;
+}
+
+/* Cover image fixed height */
+.product-card .ant-card-cover img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Naam zyada lamba ho to 2 line max, phir "..." */
+.product-card .ant-card-meta-title {
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 48px; /* 2 line ka fixed space — sab cards me same */
+}
